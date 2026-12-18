@@ -52,6 +52,10 @@ LANGUAGE ~English (by Lollorian)~
 ~english~
 ~alcool/Tra/english/setup-alcool.tra~
 
+LANGUAGE ~Simplified Chinese~
+~schinese~
+~alcool/Tra/schinese/setup-alcool.tra~
+
 LANGUAGE ~Castellano (by ¿Quien si no?)~
 ~castellano~
 ~alcool/Tra/castellano/setup-alcool.tra~
